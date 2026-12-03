@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Das Dielektrikum im Plattenkondensator</title>
+<style>
+  :root{
+    --tinte:#262626; --blau:#1F4E79; --rot:#B03030; --gruen:#1E7A3C;
+    --grau:#5a5a5a; --linie:#C9CED6; --feld:#EEF3F8; --papier:#ffffff;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:#f2f4f7;color:var(--tinte);
+    font-family:"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;}
+  .wrap{max-width:1000px;margin:0 auto;padding:16px;}
+  h1{font-size:20px;margin:0 0 4px;color:var(--blau)}
+  .sub{font-size:13px;color:var(--grau);margin:0 0 14px}
+  .karte{background:var(--papier);border:1px solid var(--linie);border-radius:8px;
+    padding:14px 16px;margin-bottom:14px}
+  .reihe{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start}
+  .spalte{flex:1 1 320px;min-width:300px}
+  canvas{width:100%;max-width:100%;height:auto;aspect-ratio:900/360;min-height:160px;display:block;border-radius:6px;background:#fbfcfd}
+  label{display:block;font-size:13px;font-weight:600;margin:10px 0 4px}
+  select,input[type=range]{width:100%}
+  select{padding:6px;font-size:14px;border:1px solid var(--linie);border-radius:5px;background:#fff}
+  .radios{display:flex;gap:14px;flex-wrap:wrap;margin-top:4px}
+  .radios label{display:flex;align-items:center;gap:6px;font-weight:400;margin:0;font-size:14px}
+  .werte{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:12px}
+  .wert{background:var(--feld);border-left:4px solid var(--blau);border-radius:5px;padding:8px 10px}
+  .wert .n{font-size:12px;color:var(--grau)}
+  .wert .v{font-size:19px;font-weight:700;font-variant-numeric:tabular-nums}
+  .hinweis{font-size:13px;color:var(--grau);margin-top:10px;line-height:1.45}
+  .warn{font-size:13px;color:var(--rot);margin-top:8px;line-height:1.45}
+  .schalter{position:absolute;right:16px;top:14px;font-size:12px;
+    background:#fff;border:1px solid var(--linie);border-radius:5px;padding:4px 8px;cursor:pointer}
+  .kopf{position:relative}
+  .fest{font-weight:700;color:var(--gruen)}
+  @media (max-width:820px){
+    .schalter{position:static;display:inline-block;margin:2px 0 10px}
+    .sub{margin-bottom:6px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="kopf">
+    <h1>Das Dielektrikum im Plattenkondensator</h1>
+    <p class="sub">Schiebe einen Isolator zwischen die Platten &mdash; einmal bei angeschlossener Quelle, einmal bei abgeklemmtem Kondensator.</p>
+    <button class="schalter" id="bewegung">Bewegung einschalten</button>
+  </div>
+
+  <div class="karte">
+    <div class="reihe">
+      <div class="spalte" style="flex:2 1 460px">
+        <canvas id="bild" width="900" height="360" aria-label="Plattenkondensator mit teilweise eingeschobenem Dielektrikum"></canvas>
+      </div>
+      <div class="spalte">
+        <label for="mat">Material zwischen den Platten</label>
+        <select id="mat">
+          <option value="1" data-n="Luft">Luft &nbsp;(&epsilon;<sub>r</sub> = 1,0)</option>
+          <option value="2.2" data-n="Papier">Papier &nbsp;(&epsilon;<sub>r</sub> = 2,2)</option>
+          <option value="6" data-n="Glas" selected>Glas &nbsp;(&epsilon;<sub>r</sub> = 6,0)</option>
+          <option value="81" data-n="Wasser">Wasser &nbsp;(&epsilon;<sub>r</sub> = 81)</option>
+        </select>
+
+        <label for="tiefe">Eingeschoben: <span id="tiefeTxt">0 %</span></label>
+        <input type="range" id="tiefe" min="0" max="100" value="0" step="1">
+
+        <label>Betriebsart</label>
+        <div class="radios">
+          <label><input type="radio" name="modus" value="u" checked> an der Quelle &mdash; <span class="fest">U fest</span></label>
+          <label><input type="radio" name="modus" value="q"> abgeklemmt &mdash; <span class="fest">Q fest</span></label>
+        </div>
+
+        <label for="spg">Spannung der Quelle: <span id="spgTxt">500 V</span></label>
+        <input type="range" id="spg" min="100" max="1000" value="500" step="10">
+
+        <div class="werte">
+          <div class="wert"><div class="n">Kapazit&auml;t C</div><div class="v" id="vC">&ndash;</div></div>
+          <div class="wert"><div class="n">Ladung Q</div><div class="v" id="vQ">&ndash;</div></div>
+          <div class="wert"><div class="n">Spannung U</div><div class="v" id="vU">&ndash;</div></div>
+          <div class="wert"><div class="n">Feldst&auml;rke E</div><div class="v" id="vE">&ndash;</div></div>
+        </div>
+
+        <p class="hinweis" id="deutung"></p>
+        <p class="warn" id="teilweise"></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="karte">
+    <p class="hinweis" style="margin:0">
+      Plattenfl&auml;che A = 0,040 m&sup2; (20 cm &times; 20 cm), Plattenabstand d = 2,0 mm.
+      Ohne Isolator ist C<sub>0</sub> = 177 pF.
+      Die Formel C = &epsilon;<sub>0</sub> &middot; &epsilon;<sub>r</sub> &middot; A/d gilt nur,
+      wenn der Raum zwischen den Platten <em>vollst&auml;ndig</em> gef&uuml;llt ist.
+    </p>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var EPS0 = 8.8541878128e-12, A = 0.040, D = 0.0020;
+  var C0 = EPS0 * A / D;              // 1,771e-10 F
+
+  var cv = document.getElementById("bild");
+  var ctx = cv.getContext("2d");
+  var elMat = document.getElementById("mat");
+  var elTiefe = document.getElementById("tiefe");
+  var elSpg = document.getElementById("spg");
+  var elTiefeTxt = document.getElementById("tiefeTxt");
+  var elSpgTxt = document.getElementById("spgTxt");
+  var elDeutung = document.getElementById("deutung");
+  var elTeil = document.getElementById("teilweise");
+  var btn = document.getElementById("bewegung");
+
+  // Bewegung: nie den Inhalt entfernen, nur die Animation. Immer uebersteuerbar.
+  var reduziert = false;
+  try {
+    reduziert = window.matchMedia &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  } catch (e) { reduziert = false; }
+  var bewegt = !reduziert;
+  function btnText(){ btn.textContent = bewegt ? "Bewegung ausschalten" : "Bewegung einschalten"; }
+  btnText();
+  btn.addEventListener("click", function(){ bewegt = !bewegt; btnText(); zeichne(); });
+
+  var qFest = null;   // gespeicherte Ladung im Modus "abgeklemmt"
+
+  function modus(){
+    var r = document.querySelectorAll('input[name="modus"]');
+    for (var i = 0; i < r.length; i++) if (r[i].checked) return r[i].value;
+    return "u";
+  }
+
+  function zustand(){
+    var er = parseFloat(elMat.value);
+    var x  = parseInt(elTiefe.value, 10) / 100;          // Fuellgrad
+    var C  = C0 * ((1 - x) + er * x);                     // Parallelschaltung
+    var U, Q;
+    if (modus() === "u") {
+      U = parseFloat(elSpg.value);
+      Q = C * U;
+      qFest = Q;                                          // merken fuer das Abklemmen
+    } else {
+      if (qFest === null) qFest = C * parseFloat(elSpg.value);
+      Q = qFest;
+      U = Q / C;
+    }
+    return { er: er, x: x, C: C, U: U, Q: Q, E: U / D };
+  }
+
+  function fmt(v, n){ return v.toFixed(n).replace(".", ","); }
+
+  function setzeWerte(z){
+    document.getElementById("vC").textContent = fmt(z.C * 1e12, 0) + " pF";
+    document.getElementById("vQ").textContent = fmt(z.Q * 1e9, 1) + " nC";
+    document.getElementById("vU").textContent = fmt(z.U, 0) + " V";
+    document.getElementById("vE").textContent = fmt(z.E / 1000, 0) + " kV/m";
+
+    elTiefeTxt.textContent = Math.round(z.x * 100) + " %";
+    elSpgTxt.textContent = elSpg.value + " V";
+    elSpg.disabled = (modus() !== "u");
+
+    var voll = z.x > 0.995;
+    if (modus() === "u") {
+      elDeutung.innerHTML = "Die Quelle h&auml;lt die Spannung fest. Weil die Kapazit&auml;t w&auml;chst, " +
+        "flie&szlig;t zus&auml;tzliche Ladung auf die Platten. Die Feldst&auml;rke bleibt unver&auml;ndert, " +
+        "denn E = U/d und beides ist fest.";
+    } else {
+      elDeutung.innerHTML = "Der Kondensator ist abgeklemmt, die Ladung kann nicht mehr abflie&szlig;en. " +
+        "Weil die Kapazit&auml;t w&auml;chst, sinkt die Spannung &mdash; und mit ihr die Feldst&auml;rke.";
+    }
+    elTeil.textContent = (z.x > 0 && !voll)
+      ? "Der Raum ist nur teilweise gefüllt. Hier gilt C = ε0 · A/d · [(1−x) + εr · x], nicht die einfache Formel."
+      : "";
+  }
+
+  // ---------------------------------------------------------------- Zeichnung
+  var phase = 0;
+
+  function zeichne(){
+    var z = zustand();
+    var W = cv.width, H = cv.height;
+    ctx.clearRect(0, 0, W, H);
+
+    var px = 110, pw = W - 220;          // Plattenbereich
+    var yo = 112, yu = 272;              // obere / untere Platte (Innenkanten)
+
+    // Platten
+    ctx.fillStyle = "#8C8C8C";
+    ctx.fillRect(px, yo - 18, pw, 18);
+    ctx.fillRect(px, yu, pw, 18);
+    ctx.strokeStyle = "#262626"; ctx.lineWidth = 1.5;
+    ctx.strokeRect(px, yo - 18, pw, 18);
+    ctx.strokeRect(px, yu, pw, 18);
+
+    // Dielektrikum
+    var dw = pw * z.x;
+    if (dw > 0.5) {
+      ctx.fillStyle = z.er >= 50 ? "rgba(120,180,225,0.55)"
+                    : z.er >= 5  ? "rgba(150,195,215,0.55)"
+                    : "rgba(215,200,165,0.65)";
+      ctx.fillRect(px, yo, dw, yu - yo);
+      ctx.strokeStyle = "#5c7c92"; ctx.lineWidth = 1.2;
+      ctx.strokeRect(px, yo, dw, yu - yo);
+      ctx.fillStyle = "#33516a"; ctx.font = "italic 14px Segoe UI, Arial";
+      ctx.textAlign = "left";
+      var nm = elMat.options[elMat.selectedIndex].getAttribute("data-n");
+      if (dw > 70) ctx.fillText(nm, px + 6, yo - 26);
+    }
+
+    // Ladungen auf den Platten: Anzahl proportional zu Q
+    var qMax = C0 * 81 * 1000;           // Obergrenze fuer die Skalierung
+    var n = Math.max(4, Math.round(6 + 26 * Math.min(1, z.Q / (qMax * 0.25))));
+    ctx.font = "bold 17px Segoe UI, Arial"; ctx.textAlign = "center";
+    for (var i = 0; i < n; i++) {
+      var xq = px + pw * (i + 0.5) / n;
+      ctx.fillStyle = "#B03030"; ctx.fillText("+", xq, yo - 4);
+      ctx.fillStyle = "#1F4E79"; ctx.fillText("−", xq, yu + 15);
+    }
+
+    // Feldlinien: Dichte proportional zu E
+    var eMax = 1000 / D;                 // bei 1000 V
+    var m = Math.max(3, Math.round(4 + 20 * Math.min(1, z.E / eMax)));
+    for (var k = 0; k < m; k++) {
+      var xf = px + pw * (k + 0.5) / m;
+      var imDiel = xf < px + dw;
+      ctx.strokeStyle = imDiel ? "#9fb4c4" : "#BFC6D4";
+      ctx.lineWidth = 1.4;
+      ctx.beginPath(); ctx.moveTo(xf, yo + 26); ctx.lineTo(xf, yu - 24); ctx.stroke();
+      ctx.beginPath();
+      ctx.moveTo(xf - 4, yu - 32); ctx.lineTo(xf, yu - 24); ctx.lineTo(xf + 4, yu - 32);
+      ctx.stroke();
+    }
+
+    // Dipole im Dielektrikum
+    if (dw > 20) {
+      var spalten = Math.max(1, Math.floor(dw / 52));
+      var zeilen = 2;
+      for (var a = 0; a < spalten; a++) {
+        for (var b = 0; b < zeilen; b++) {
+          var dx = px + dw * (a + 0.5) / spalten;
+          var yB0 = yo + 34, yB1 = yu - 32;
+          var dy = yB0 + (yB1 - yB0) * (b + 0.5) / zeilen;
+          var wob = bewegt ? Math.sin(phase + a * 0.7 + b * 1.3) * 1.6 : 0;
+          ctx.strokeStyle = "#7a5a2a"; ctx.lineWidth = 2;
+          ctx.beginPath(); ctx.moveTo(dx + wob, dy - 8); ctx.lineTo(dx + wob, dy + 8); ctx.stroke();
+          ctx.fillStyle = "#1F4E79"; ctx.font = "bold 13px Segoe UI, Arial";
+          ctx.fillText("−", dx + wob, dy - 9);
+          ctx.fillStyle = "#B03030";
+          ctx.fillText("+", dx + wob, dy + 19);
+        }
+      }
+      // Oberflaechenladungen des Dielektrikums
+      ctx.font = "bold 14px Segoe UI, Arial";
+      var ns = Math.max(2, Math.floor(dw / 38));
+      for (var s = 0; s < ns; s++) {
+        var xs = px + dw * (s + 0.5) / ns;
+        ctx.fillStyle = "#1F4E79"; ctx.fillText("−", xs, yo + 15);
+        ctx.fillStyle = "#B03030"; ctx.fillText("+", xs, yu - 5);
+      }
+    }
+
+    // Beschriftung
+    ctx.textAlign = "left";
+    ctx.fillStyle = "#5a5a5a"; ctx.font = "13px Segoe UI, Arial";
+    ctx.fillText("Plattenfläche A = 0,040 m²", px, 44);
+    ctx.fillText("Plattenabstand d = 2,0 mm", px, 64);
+
+    // Quelle oder offener Schalter
+    ctx.strokeStyle = "#262626"; ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.moveTo(px, yo - 9); ctx.lineTo(px - 60, yo - 9);
+    ctx.moveTo(px, yu + 9); ctx.lineTo(px - 60, yu + 9);
+    ctx.stroke();
+    var ym = (yo + yu) / 2;
+    if (modus() === "u") {
+      ctx.beginPath();
+      ctx.moveTo(px - 60, yo - 9); ctx.lineTo(px - 60, ym - 16);
+      ctx.moveTo(px - 60, yu + 9); ctx.lineTo(px - 60, ym + 16);
+      ctx.stroke();
+      ctx.beginPath();
+      ctx.moveTo(px - 76, ym - 16); ctx.lineTo(px - 44, ym - 16);
+      ctx.moveTo(px - 68, ym - 8);  ctx.lineTo(px - 52, ym - 8);
+      ctx.moveTo(px - 76, ym + 8);  ctx.lineTo(px - 44, ym + 8);
+      ctx.moveTo(px - 68, ym + 16); ctx.lineTo(px - 52, ym + 16);
+      ctx.stroke();
+      ctx.fillStyle = "#1E7A3C"; ctx.font = "13px Segoe UI, Arial"; ctx.textAlign = "center";
+      ctx.fillText("Quelle", px - 60, yu + 42);
+    } else {
+      ctx.beginPath();
+      ctx.moveTo(px - 60, yo - 9); ctx.lineTo(px - 60, ym - 20);
+      ctx.moveTo(px - 60, yu + 9); ctx.lineTo(px - 60, ym + 20);
+      ctx.stroke();
+      ctx.beginPath();                       // offener Schalter
+      ctx.moveTo(px - 60, ym + 20); ctx.lineTo(px - 38, ym - 10);
+      ctx.stroke();
+      ctx.fillStyle = "#B03030"; ctx.font = "13px Segoe UI, Arial"; ctx.textAlign = "center";
+      ctx.fillText("abgeklemmt", px - 56, yu + 42);
+    }
+
+    setzeWerte(z);
+  }
+
+  function schleife(){
+    if (bewegt) { phase += 0.07; zeichne(); }
+    requestAnimationFrame(schleife);
+  }
+
+  zeichne();                      // immer zuerst: das Bild darf an nichts anderem haengen
+  requestAnimationFrame(schleife);
+  window.addEventListener("resize", zeichne);
+  window.addEventListener("load", zeichne);
+
+  var evs = ["change", "input"];
+  for (var a = 0; a < evs.length; a++) {
+    elMat.addEventListener(evs[a], zeichne);
+    elTiefe.addEventListener(evs[a], zeichne);
+    elSpg.addEventListener(evs[a], zeichne);
+  }
+  var radios = document.querySelectorAll('input[name="modus"]');
+  for (var b2 = 0; b2 < radios.length; b2++) {
+    radios[b2].addEventListener("change", function(){
+      if (modus() === "q") {           // beim Abklemmen die aktuelle Ladung einfrieren
+        var er = parseFloat(elMat.value);
+        var x = parseInt(elTiefe.value, 10) / 100;
+        qFest = C0 * ((1 - x) + er * x) * parseFloat(elSpg.value);
+      } else {
+        qFest = null;
+      }
+      zeichne();
+    });
+  }
+})();
+</script>
+</body>
+</html>
