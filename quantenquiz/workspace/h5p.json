@@ -1,0 +1,22 @@
+{
+ "title": "Quantenquiz",
+ "language": "de",
+ "mainLibrary": "H5P.QuestionSet",
+ "embedTypes": [
+  "div"
+ ],
+ "license": "U",
+ "defaultLanguage": "de",
+ "preloadedDependencies": [
+  {
+   "machineName": "H5P.QuestionSet",
+   "majorVersion": 1,
+   "minorVersion": 20
+  },
+  {
+   "machineName": "H5P.MultiChoice",
+   "majorVersion": 1,
+   "minorVersion": 16
+  }
+ ]
+}

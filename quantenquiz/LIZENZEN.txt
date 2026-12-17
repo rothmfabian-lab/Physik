@@ -1,0 +1,13 @@
+Quantenquiz – verwendete Software
+
+H5P-Inhaltstypen (H5P.QuestionSet, H5P.MultiChoice, H5P.Question, H5P.JoubelUI,
+H5P.Transition, H5P.FontIcons, H5P.Video): Copyright (c) Joubel AS, MIT-Lizenz.
+Quelle: https://github.com/h5p
+FontAwesome 4.5: Schrift unter SIL OFL 1.1, CSS unter MIT-Lizenz.
+h5p-standalone 3.8.2: Copyright (c) tunapanda, MIT-Lizenz.
+Quelle: https://github.com/tunapanda/h5p-standalone
+
+MIT-Lizenz: Die Software darf frei verwendet, verändert und weitergegeben werden,
+sofern dieser Hinweis erhalten bleibt. Sie wird ohne jede Gewährleistung bereitgestellt.
+
+Fragen: eigene Inhalte für den Physikunterricht.

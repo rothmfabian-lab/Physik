@@ -1,0 +1,2034 @@
+{
+ "introPage": {
+  "showIntroPage": true,
+  "title": "Quantenquiz",
+  "introduction": "<p>Rückblick auf den Quantenblock: vom Hallwachs-Versuch bis zu den Linienspektren. 19 Fragen, jeweils genau eine Antwort richtig.</p><p>Die Teams beraten, dann wird geklickt.</p>",
+  "startButtonText": "Los geht’s"
+ },
+ "progressType": "textual",
+ "passPercentage": 50,
+ "questions": [
+  {
+   "library": "H5P.MultiChoice 1.16",
+   "subContentId": "91796f42-b4ea-43fb-b6b6-d74ee14fb66d",
+   "metadata": {
+    "contentType": "Multiple Choice",
+    "license": "U",
+    "title": "Frage 1"
+   },
+   "params": {
+    "question": "<p>Hallwachs-Versuch: Eine <strong>negativ</strong> geladene Zinkplatte wird mit dem Licht der Quecksilberdampflampe beleuchtet. Was passiert?</p>",
+    "answers": [
+     {
+      "text": "<div>Die Platte entlädt sich.</div>",
+      "correct": true,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Richtig!</strong> Das UV-Licht löst Elektronen aus der Zinkoberfläche. Die Platte verliert ihre Überschussladung, der Zeiger des Elektroskops fällt.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Die Platte lädt sich noch stärker negativ auf.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Das UV-Licht löst Elektronen aus der Zinkoberfläche. Die Platte verliert ihre Überschussladung, der Zeiger des Elektroskops fällt.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Nichts, Licht kann keine Ladung verändern.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Das UV-Licht löst Elektronen aus der Zinkoberfläche. Die Platte verliert ihre Überschussladung, der Zeiger des Elektroskops fällt.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Die Platte wird positiv geladen und bleibt dann so.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Das UV-Licht löst Elektronen aus der Zinkoberfläche. Die Platte verliert ihre Überschussladung, der Zeiger des Elektroskops fällt.</div>",
+       "notChosenFeedback": ""
+      }
+     }
+    ],
+    "media": {
+     "disableImageZooming": false
+    },
+    "overallFeedback": [
+     {
+      "from": 0,
+      "to": 100
+     }
+    ],
+    "behaviour": {
+     "enableRetry": false,
+     "enableSolutionsButton": true,
+     "enableCheckButton": true,
+     "type": "auto",
+     "singlePoint": false,
+     "randomAnswers": true,
+     "showSolutionsRequiresInput": true,
+     "confirmCheckDialog": false,
+     "confirmRetryDialog": false,
+     "autoCheck": false,
+     "passPercentage": 100,
+     "showScorePoints": true
+    },
+    "UI": {
+     "checkAnswerButton": "Überprüfen",
+     "submitAnswerButton": "Abgeben",
+     "showSolutionButton": "Lösung zeigen",
+     "tryAgainButton": "Nochmal",
+     "tipsLabel": "Tipp anzeigen",
+     "scoreBarLabel": ":num von :total Punkten",
+     "tipAvailable": "Tipp verfügbar",
+     "feedbackAvailable": "Rückmeldung verfügbar",
+     "readFeedback": "Rückmeldung vorlesen",
+     "wrongAnswer": "Falsche Antwort",
+     "correctAnswer": "Richtige Antwort",
+     "shouldCheck": "Hätte gewählt werden müssen",
+     "shouldNotCheck": "Hätte nicht gewählt werden müssen",
+     "noInput": "Bitte erst eine Antwort wählen",
+     "a11yCheck": "Antwort überprüfen",
+     "a11yShowSolution": "Lösung anzeigen",
+     "a11yRetry": "Nochmal versuchen"
+    },
+    "confirmCheck": {
+     "header": "Abgeben?",
+     "body": "Sicher?",
+     "cancelLabel": "Abbrechen",
+     "confirmLabel": "Abgeben"
+    },
+    "confirmRetry": {
+     "header": "Nochmal?",
+     "body": "Sicher?",
+     "cancelLabel": "Abbrechen",
+     "confirmLabel": "Bestätigen"
+    }
+   }
+  },
+  {
+   "library": "H5P.MultiChoice 1.16",
+   "subContentId": "bf3aaf10-f5b1-401d-a24b-ac2e947ac218",
+   "metadata": {
+    "contentType": "Multiple Choice",
+    "license": "U",
+    "title": "Frage 2"
+   },
+   "params": {
+    "question": "<p>Dieselbe Platte wird <strong>positiv</strong> geladen und mit UV-Licht beleuchtet. Was beobachtet man?</p>",
+    "answers": [
+     {
+      "text": "<div>Nichts, der Ausschlag bleibt.</div>",
+      "correct": true,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Richtig!</strong> Auch jetzt werden Elektronen ausgelöst. Die positive Platte zieht sie aber sofort wieder zurück.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Sie entlädt sich genauso schnell wie vorher.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Auch jetzt werden Elektronen ausgelöst. Die positive Platte zieht sie aber sofort wieder zurück.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Sie entlädt sich langsamer.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Auch jetzt werden Elektronen ausgelöst. Die positive Platte zieht sie aber sofort wieder zurück.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Der Ausschlag wird größer.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Auch jetzt werden Elektronen ausgelöst. Die positive Platte zieht sie aber sofort wieder zurück.</div>",
+       "notChosenFeedback": ""
+      }
+     }
+    ],
+    "media": {
+     "disableImageZooming": false
+    },
+    "overallFeedback": [
+     {
+      "from": 0,
+      "to": 100
+     }
+    ],
+    "behaviour": {
+     "enableRetry": false,
+     "enableSolutionsButton": true,
+     "enableCheckButton": true,
+     "type": "auto",
+     "singlePoint": false,
+     "randomAnswers": true,
+     "showSolutionsRequiresInput": true,
+     "confirmCheckDialog": false,
+     "confirmRetryDialog": false,
+     "autoCheck": false,
+     "passPercentage": 100,
+     "showScorePoints": true
+    },
+    "UI": {
+     "checkAnswerButton": "Überprüfen",
+     "submitAnswerButton": "Abgeben",
+     "showSolutionButton": "Lösung zeigen",
+     "tryAgainButton": "Nochmal",
+     "tipsLabel": "Tipp anzeigen",
+     "scoreBarLabel": ":num von :total Punkten",
+     "tipAvailable": "Tipp verfügbar",
+     "feedbackAvailable": "Rückmeldung verfügbar",
+     "readFeedback": "Rückmeldung vorlesen",
+     "wrongAnswer": "Falsche Antwort",
+     "correctAnswer": "Richtige Antwort",
+     "shouldCheck": "Hätte gewählt werden müssen",
+     "shouldNotCheck": "Hätte nicht gewählt werden müssen",
+     "noInput": "Bitte erst eine Antwort wählen",
+     "a11yCheck": "Antwort überprüfen",
+     "a11yShowSolution": "Lösung anzeigen",
+     "a11yRetry": "Nochmal versuchen"
+    },
+    "confirmCheck": {
+     "header": "Abgeben?",
+     "body": "Sicher?",
+     "cancelLabel": "Abbrechen",
+     "confirmLabel": "Abgeben"
+    },
+    "confirmRetry": {
+     "header": "Nochmal?",
+     "body": "Sicher?",
+     "cancelLabel": "Abbrechen",
+     "confirmLabel": "Bestätigen"
+    }
+   }
+  },
+  {
+   "library": "H5P.MultiChoice 1.16",
+   "subContentId": "63c797d6-caca-4d69-98d2-f0fb5afc9eda",
+   "metadata": {
+    "contentType": "Multiple Choice",
+    "license": "U",
+    "title": "Frage 3"
+   },
+   "params": {
+    "question": "<p>Man stellt eine Glasscheibe zwischen Lampe und negativ geladene Zinkplatte. Die Entladung stoppt. Warum?</p>",
+    "answers": [
+     {
+      "text": "<div>Glas lässt kein UV-Licht durch.</div>",
+      "correct": true,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Richtig!</strong> Sichtbares Licht kommt durch das Glas hindurch, UV-Licht nicht. Und nur das UV-Licht löst Elektronen aus Zink.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Glas schirmt das elektrische Feld der Platte ab.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Sichtbares Licht kommt durch das Glas hindurch, UV-Licht nicht. Und nur das UV-Licht löst Elektronen aus Zink.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Das Licht wird durch das Glas zu schwach.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Sichtbares Licht kommt durch das Glas hindurch, UV-Licht nicht. Und nur das UV-Licht löst Elektronen aus Zink.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Glas lädt sich auf und hält die Elektronen fest.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Sichtbares Licht kommt durch das Glas hindurch, UV-Licht nicht. Und nur das UV-Licht löst Elektronen aus Zink.</div>",
+       "notChosenFeedback": ""
+      }
+     }
+    ],
+    "media": {
+     "disableImageZooming": false
+    },
+    "overallFeedback": [
+     {
+      "from": 0,
+      "to": 100
+     }
+    ],
+    "behaviour": {
+     "enableRetry": false,
+     "enableSolutionsButton": true,
+     "enableCheckButton": true,
+     "type": "auto",
+     "singlePoint": false,
+     "randomAnswers": true,
+     "showSolutionsRequiresInput": true,
+     "confirmCheckDialog": false,
+     "confirmRetryDialog": false,
+     "autoCheck": false,
+     "passPercentage": 100,
+     "showScorePoints": true
+    },
+    "UI": {
+     "checkAnswerButton": "Überprüfen",
+     "submitAnswerButton": "Abgeben",
+     "showSolutionButton": "Lösung zeigen",
+     "tryAgainButton": "Nochmal",
+     "tipsLabel": "Tipp anzeigen",
+     "scoreBarLabel": ":num von :total Punkten",
+     "tipAvailable": "Tipp verfügbar",
+     "feedbackAvailable": "Rückmeldung verfügbar",
+     "readFeedback": "Rückmeldung vorlesen",
+     "wrongAnswer": "Falsche Antwort",
+     "correctAnswer": "Richtige Antwort",
+     "shouldCheck": "Hätte gewählt werden müssen",
+     "shouldNotCheck": "Hätte nicht gewählt werden müssen",
+     "noInput": "Bitte erst eine Antwort wählen",
+     "a11yCheck": "Antwort überprüfen",
+     "a11yShowSolution": "Lösung anzeigen",
+     "a11yRetry": "Nochmal versuchen"
+    },
+    "confirmCheck": {
+     "header": "Abgeben?",
+     "body": "Sicher?",
+     "cancelLabel": "Abbrechen",
+     "confirmLabel": "Abgeben"
+    },
+    "confirmRetry": {
+     "header": "Nochmal?",
+     "body": "Sicher?",
+     "cancelLabel": "Abbrechen",
+     "confirmLabel": "Bestätigen"
+    }
+   }
+  },
+  {
+   "library": "H5P.MultiChoice 1.16",
+   "subContentId": "c52d7390-2e13-487c-98a7-cde5b544d584",
+   "metadata": {
+    "contentType": "Multiple Choice",
+    "license": "U",
+    "title": "Frage 4"
+   },
+   "params": {
+    "question": "<p>Welche Beobachtung kann das <strong>Wellenmodell</strong> des Lichts nicht erklären?</p>",
+    "answers": [
+     {
+      "text": "<div>Sehr helles Handylicht entlädt die Platte nie, schwaches UV-Licht sofort.</div>",
+      "correct": true,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Richtig!</strong> Im Wellenmodell bringt eine hellere Welle mehr Energie. Dann müsste auch sehr helles sichtbares Licht irgendwann Elektronen auslösen. Das passiert nie.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>UV-Licht entlädt die Platte.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Im Wellenmodell bringt eine hellere Welle mehr Energie. Dann müsste auch sehr helles sichtbares Licht irgendwann Elektronen auslösen. Das passiert nie.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Helleres UV-Licht entlädt die Platte schneller.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Im Wellenmodell bringt eine hellere Welle mehr Energie. Dann müsste auch sehr helles sichtbares Licht irgendwann Elektronen auslösen. Das passiert nie.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Eine positive Platte entlädt sich nicht.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Im Wellenmodell bringt eine hellere Welle mehr Energie. Dann müsste auch sehr helles sichtbares Licht irgendwann Elektronen auslösen. Das passiert nie.</div>",
+       "notChosenFeedback": ""
+      }
+     }
+    ],
+    "media": {
+     "disableImageZooming": false
+    },
+    "overallFeedback": [
+     {
+      "from": 0,
+      "to": 100
+     }
+    ],
+    "behaviour": {
+     "enableRetry": false,
+     "enableSolutionsButton": true,
+     "enableCheckButton": true,
+     "type": "auto",
+     "singlePoint": false,
+     "randomAnswers": true,
+     "showSolutionsRequiresInput": true,
+     "confirmCheckDialog": false,
+     "confirmRetryDialog": false,
+     "autoCheck": false,
+     "passPercentage": 100,
+     "showScorePoints": true
+    },
+    "UI": {
+     "checkAnswerButton": "Überprüfen",
+     "submitAnswerButton": "Abgeben",
+     "showSolutionButton": "Lösung zeigen",
+     "tryAgainButton": "Nochmal",
+     "tipsLabel": "Tipp anzeigen",
+     "scoreBarLabel": ":num von :total Punkten",
+     "tipAvailable": "Tipp verfügbar",
+     "feedbackAvailable": "Rückmeldung verfügbar",
+     "readFeedback": "Rückmeldung vorlesen",
+     "wrongAnswer": "Falsche Antwort",
+     "correctAnswer": "Richtige Antwort",
+     "shouldCheck": "Hätte gewählt werden müssen",
+     "shouldNotCheck": "Hätte nicht gewählt werden müssen",
+     "noInput": "Bitte erst eine Antwort wählen",
+     "a11yCheck": "Antwort überprüfen",
+     "a11yShowSolution": "Lösung anzeigen",
+     "a11yRetry": "Nochmal versuchen"
+    },
+    "confirmCheck": {
+     "header": "Abgeben?",
+     "body": "Sicher?",
+     "cancelLabel": "Abbrechen",
+     "confirmLabel": "Abgeben"
+    },
+    "confirmRetry": {
+     "header": "Nochmal?",
+     "body": "Sicher?",
+     "cancelLabel": "Abbrechen",
+     "confirmLabel": "Bestätigen"
+    }
+   }
+  },
+  {
+   "library": "H5P.MultiChoice 1.16",
+   "subContentId": "dee9b5e5-05a8-4afd-aeae-e62c2aa464fb",
+   "metadata": {
+    "contentType": "Multiple Choice",
+    "license": "U",
+    "title": "Frage 5"
+   },
+   "params": {
+    "question": "<p>Wovon hängt die Energie eines einzelnen Photons ab?</p>",
+    "answers": [
+     {
+      "text": "<div>Nur von der Frequenz des Lichts.</div>",
+      "correct": true,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Richtig!</strong> E = h · f. Die Helligkeit legt nur fest, wie viele Photonen pro Sekunde ankommen.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Von der Helligkeit des Lichts.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> E = h · f. Die Helligkeit legt nur fest, wie viele Photonen pro Sekunde ankommen.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Von der Frequenz und der Helligkeit.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> E = h · f. Die Helligkeit legt nur fest, wie viele Photonen pro Sekunde ankommen.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Vom Material, auf das das Licht trifft.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> E = h · f. Die Helligkeit legt nur fest, wie viele Photonen pro Sekunde ankommen.</div>",
+       "notChosenFeedback": ""
+      }
+     }
+    ],
+    "media": {
+     "disableImageZooming": false
+    },
+    "overallFeedback": [
+     {
+      "from": 0,
+      "to": 100
+     }
+    ],
+    "behaviour": {
+     "enableRetry": false,
+     "enableSolutionsButton": true,
+     "enableCheckButton": true,
+     "type": "auto",
+     "singlePoint": false,
+     "randomAnswers": true,
+     "showSolutionsRequiresInput": true,
+     "confirmCheckDialog": false,
+     "confirmRetryDialog": false,
+     "autoCheck": false,
+     "passPercentage": 100,
+     "showScorePoints": true
+    },
+    "UI": {
+     "checkAnswerButton": "Überprüfen",
+     "submitAnswerButton": "Abgeben",
+     "showSolutionButton": "Lösung zeigen",
+     "tryAgainButton": "Nochmal",
+     "tipsLabel": "Tipp anzeigen",
+     "scoreBarLabel": ":num von :total Punkten",
+     "tipAvailable": "Tipp verfügbar",
+     "feedbackAvailable": "Rückmeldung verfügbar",
+     "readFeedback": "Rückmeldung vorlesen",
+     "wrongAnswer": "Falsche Antwort",
+     "correctAnswer": "Richtige Antwort",
+     "shouldCheck": "Hätte gewählt werden müssen",
+     "shouldNotCheck": "Hätte nicht gewählt werden müssen",
+     "noInput": "Bitte erst eine Antwort wählen",
+     "a11yCheck": "Antwort überprüfen",
+     "a11yShowSolution": "Lösung anzeigen",
+     "a11yRetry": "Nochmal versuchen"
+    },
+    "confirmCheck": {
+     "header": "Abgeben?",
+     "body": "Sicher?",
+     "cancelLabel": "Abbrechen",
+     "confirmLabel": "Abgeben"
+    },
+    "confirmRetry": {
+     "header": "Nochmal?",
+     "body": "Sicher?",
+     "cancelLabel": "Abbrechen",
+     "confirmLabel": "Bestätigen"
+    }
+   }
+  },
+  {
+   "library": "H5P.MultiChoice 1.16",
+   "subContentId": "ef92fc1c-2733-415f-b336-33499042ccf8",
+   "metadata": {
+    "contentType": "Multiple Choice",
+    "license": "U",
+    "title": "Frage 6"
+   },
+   "params": {
+    "question": "<p>Zink hat eine Austrittsarbeit von 4,3 eV. Ein UV-Photon mit 4,88 eV trifft auf die Platte. Wie groß ist die kinetische Energie des schnellsten Elektrons?</p>",
+    "answers": [
+     {
+      "text": "<div>0,59 eV</div>",
+      "correct": true,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Richtig!</strong> Energiebilanz: h · f = W<sub>A</sub> + E<sub>kin</sub>, also 4,88 eV − 4,3 eV ≈ 0,59 eV.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>4,88 eV</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Energiebilanz: h · f = W<sub>A</sub> + E<sub>kin</sub>, also 4,88 eV − 4,3 eV ≈ 0,59 eV.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>9,18 eV</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Energiebilanz: h · f = W<sub>A</sub> + E<sub>kin</sub>, also 4,88 eV − 4,3 eV ≈ 0,59 eV.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>4,30 eV</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Energiebilanz: h · f = W<sub>A</sub> + E<sub>kin</sub>, also 4,88 eV − 4,3 eV ≈ 0,59 eV.</div>",
+       "notChosenFeedback": ""
+      }
+     }
+    ],
+    "media": {
+     "disableImageZooming": false
+    },
+    "overallFeedback": [
+     {
+      "from": 0,
+      "to": 100
+     }
+    ],
+    "behaviour": {
+     "enableRetry": false,
+     "enableSolutionsButton": true,
+     "enableCheckButton": true,
+     "type": "auto",
+     "singlePoint": false,
+     "randomAnswers": true,
+     "showSolutionsRequiresInput": true,
+     "confirmCheckDialog": false,
+     "confirmRetryDialog": false,
+     "autoCheck": false,
+     "passPercentage": 100,
+     "showScorePoints": true
+    },
+    "UI": {
+     "checkAnswerButton": "Überprüfen",
+     "submitAnswerButton": "Abgeben",
+     "showSolutionButton": "Lösung zeigen",
+     "tryAgainButton": "Nochmal",
+     "tipsLabel": "Tipp anzeigen",
+     "scoreBarLabel": ":num von :total Punkten",
+     "tipAvailable": "Tipp verfügbar",
+     "feedbackAvailable": "Rückmeldung verfügbar",
+     "readFeedback": "Rückmeldung vorlesen",
+     "wrongAnswer": "Falsche Antwort",
+     "correctAnswer": "Richtige Antwort",
+     "shouldCheck": "Hätte gewählt werden müssen",
+     "shouldNotCheck": "Hätte nicht gewählt werden müssen",
+     "noInput": "Bitte erst eine Antwort wählen",
+     "a11yCheck": "Antwort überprüfen",
+     "a11yShowSolution": "Lösung anzeigen",
+     "a11yRetry": "Nochmal versuchen"
+    },
+    "confirmCheck": {
+     "header": "Abgeben?",
+     "body": "Sicher?",
+     "cancelLabel": "Abbrechen",
+     "confirmLabel": "Abgeben"
+    },
+    "confirmRetry": {
+     "header": "Nochmal?",
+     "body": "Sicher?",
+     "cancelLabel": "Abbrechen",
+     "confirmLabel": "Bestätigen"
+    }
+   }
+  },
+  {
+   "library": "H5P.MultiChoice 1.16",
+   "subContentId": "1204f170-e2f0-4d8a-8589-e4ddb8babcc6",
+   "metadata": {
+    "contentType": "Multiple Choice",
+    "license": "U",
+    "title": "Frage 7"
+   },
+   "params": {
+    "question": "<p>Bei der Gegenfeldmethode erhöht man die Gegenspannung, bis kein Strom mehr fließt. Was verrät diese Spannung?</p>",
+    "answers": [
+     {
+      "text": "<div>Die größte kinetische Energie der ausgelösten Elektronen.</div>",
+      "correct": true,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Richtig!</strong> Gerade die schnellsten Elektronen schaffen es nicht mehr gegen das Feld: e · U = E<sub>kin,max</sub>.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Die Anzahl der ausgelösten Elektronen.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Gerade die schnellsten Elektronen schaffen es nicht mehr gegen das Feld: e · U = E<sub>kin,max</sub>.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Die Helligkeit des Lichts.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Gerade die schnellsten Elektronen schaffen es nicht mehr gegen das Feld: e · U = E<sub>kin,max</sub>.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Die Austrittsarbeit des Kathodenmaterials.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Gerade die schnellsten Elektronen schaffen es nicht mehr gegen das Feld: e · U = E<sub>kin,max</sub>.</div>",
+       "notChosenFeedback": ""
+      }
+     }
+    ],
+    "media": {
+     "disableImageZooming": false
+    },
+    "overallFeedback": [
+     {
+      "from": 0,
+      "to": 100
+     }
+    ],
+    "behaviour": {
+     "enableRetry": false,
+     "enableSolutionsButton": true,
+     "enableCheckButton": true,
+     "type": "auto",
+     "singlePoint": false,
+     "randomAnswers": true,
+     "showSolutionsRequiresInput": true,
+     "confirmCheckDialog": false,
+     "confirmRetryDialog": false,
+     "autoCheck": false,
+     "passPercentage": 100,
+     "showScorePoints": true
+    },
+    "UI": {
+     "checkAnswerButton": "Überprüfen",
+     "submitAnswerButton": "Abgeben",
+     "showSolutionButton": "Lösung zeigen",
+     "tryAgainButton": "Nochmal",
+     "tipsLabel": "Tipp anzeigen",
+     "scoreBarLabel": ":num von :total Punkten",
+     "tipAvailable": "Tipp verfügbar",
+     "feedbackAvailable": "Rückmeldung verfügbar",
+     "readFeedback": "Rückmeldung vorlesen",
+     "wrongAnswer": "Falsche Antwort",
+     "correctAnswer": "Richtige Antwort",
+     "shouldCheck": "Hätte gewählt werden müssen",
+     "shouldNotCheck": "Hätte nicht gewählt werden müssen",
+     "noInput": "Bitte erst eine Antwort wählen",
+     "a11yCheck": "Antwort überprüfen",
+     "a11yShowSolution": "Lösung anzeigen",
+     "a11yRetry": "Nochmal versuchen"
+    },
+    "confirmCheck": {
+     "header": "Abgeben?",
+     "body": "Sicher?",
+     "cancelLabel": "Abbrechen",
+     "confirmLabel": "Abgeben"
+    },
+    "confirmRetry": {
+     "header": "Nochmal?",
+     "body": "Sicher?",
+     "cancelLabel": "Abbrechen",
+     "confirmLabel": "Bestätigen"
+    }
+   }
+  },
+  {
+   "library": "H5P.MultiChoice 1.16",
+   "subContentId": "e7234924-22be-4f07-914b-762bc47805f7",
+   "metadata": {
+    "contentType": "Multiple Choice",
+    "license": "U",
+    "title": "Frage 8"
+   },
+   "params": {
+    "question": "<p>Man trägt die Gegenspannung über der Frequenz des Lichts auf und erhält eine Gerade. Welche Größe steckt in ihrer Steigung?</p>",
+    "answers": [
+     {
+      "text": "<div>Das Planck'sche Wirkungsquantum h (genauer h/e).</div>",
+      "correct": true,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Richtig!</strong> Aus e · U = h · f − W<sub>A</sub> folgt U = (h/e) · f − W<sub>A</sub>/e. Die Steigung ist h/e, der Achsenabschnitt liefert die Austrittsarbeit.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Die Lichtgeschwindigkeit c.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Aus e · U = h · f − W<sub>A</sub> folgt U = (h/e) · f − W<sub>A</sub>/e. Die Steigung ist h/e, der Achsenabschnitt liefert die Austrittsarbeit.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Die Austrittsarbeit.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Aus e · U = h · f − W<sub>A</sub> folgt U = (h/e) · f − W<sub>A</sub>/e. Die Steigung ist h/e, der Achsenabschnitt liefert die Austrittsarbeit.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Die Elementarladung allein.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Aus e · U = h · f − W<sub>A</sub> folgt U = (h/e) · f − W<sub>A</sub>/e. Die Steigung ist h/e, der Achsenabschnitt liefert die Austrittsarbeit.</div>",
+       "notChosenFeedback": ""
+      }
+     }
+    ],
+    "media": {
+     "disableImageZooming": false
+    },
+    "overallFeedback": [
+     {
+      "from": 0,
+      "to": 100
+     }
+    ],
+    "behaviour": {
+     "enableRetry": false,
+     "enableSolutionsButton": true,
+     "enableCheckButton": true,
+     "type": "auto",
+     "singlePoint": false,
+     "randomAnswers": true,
+     "showSolutionsRequiresInput": true,
+     "confirmCheckDialog": false,
+     "confirmRetryDialog": false,
+     "autoCheck": false,
+     "passPercentage": 100,
+     "showScorePoints": true
+    },
+    "UI": {
+     "checkAnswerButton": "Überprüfen",
+     "submitAnswerButton": "Abgeben",
+     "showSolutionButton": "Lösung zeigen",
+     "tryAgainButton": "Nochmal",
+     "tipsLabel": "Tipp anzeigen",
+     "scoreBarLabel": ":num von :total Punkten",
+     "tipAvailable": "Tipp verfügbar",
+     "feedbackAvailable": "Rückmeldung verfügbar",
+     "readFeedback": "Rückmeldung vorlesen",
+     "wrongAnswer": "Falsche Antwort",
+     "correctAnswer": "Richtige Antwort",
+     "shouldCheck": "Hätte gewählt werden müssen",
+     "shouldNotCheck": "Hätte nicht gewählt werden müssen",
+     "noInput": "Bitte erst eine Antwort wählen",
+     "a11yCheck": "Antwort überprüfen",
+     "a11yShowSolution": "Lösung anzeigen",
+     "a11yRetry": "Nochmal versuchen"
+    },
+    "confirmCheck": {
+     "header": "Abgeben?",
+     "body": "Sicher?",
+     "cancelLabel": "Abbrechen",
+     "confirmLabel": "Abgeben"
+    },
+    "confirmRetry": {
+     "header": "Nochmal?",
+     "body": "Sicher?",
+     "cancelLabel": "Abbrechen",
+     "confirmLabel": "Bestätigen"
+    }
+   }
+  },
+  {
+   "library": "H5P.MultiChoice 1.16",
+   "subContentId": "6f448681-4890-4997-93ae-9ec81b276cc5",
+   "metadata": {
+    "contentType": "Multiple Choice",
+    "license": "U",
+    "title": "Frage 9"
+   },
+   "params": {
+    "question": "<p>Warum beobachtet man bei einem fliegenden Fußball keine Beugung, bei Elektronen aber schon?</p>",
+    "answers": [
+     {
+      "text": "<div>Seine de-Broglie-Wellenlänge ist viel zu klein.</div>",
+      "correct": true,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Richtig!</strong> λ = h/p. Beim Fußball kommt etwa 6 · 10<sup>−35</sup> m heraus, unvorstellbar viel kleiner als jedes Hindernis. Ein Elektron nach 100 V hat dagegen 123 pm, das ist Atomgröße.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Ein Fußball hat keine Ladung.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> λ = h/p. Beim Fußball kommt etwa 6 · 10<sup>−35</sup> m heraus, unvorstellbar viel kleiner als jedes Hindernis. Ein Elektron nach 100 V hat dagegen 123 pm, das ist Atomgröße.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Ein Fußball ist zu langsam.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> λ = h/p. Beim Fußball kommt etwa 6 · 10<sup>−35</sup> m heraus, unvorstellbar viel kleiner als jedes Hindernis. Ein Elektron nach 100 V hat dagegen 123 pm, das ist Atomgröße.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Nur Elementarteilchen haben eine Wellenlänge.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> λ = h/p. Beim Fußball kommt etwa 6 · 10<sup>−35</sup> m heraus, unvorstellbar viel kleiner als jedes Hindernis. Ein Elektron nach 100 V hat dagegen 123 pm, das ist Atomgröße.</div>",
+       "notChosenFeedback": ""
+      }
+     }
+    ],
+    "media": {
+     "disableImageZooming": false
+    },
+    "overallFeedback": [
+     {
+      "from": 0,
+      "to": 100
+     }
+    ],
+    "behaviour": {
+     "enableRetry": false,
+     "enableSolutionsButton": true,
+     "enableCheckButton": true,
+     "type": "auto",
+     "singlePoint": false,
+     "randomAnswers": true,
+     "showSolutionsRequiresInput": true,
+     "confirmCheckDialog": false,
+     "confirmRetryDialog": false,
+     "autoCheck": false,
+     "passPercentage": 100,
+     "showScorePoints": true
+    },
+    "UI": {
+     "checkAnswerButton": "Überprüfen",
+     "submitAnswerButton": "Abgeben",
+     "showSolutionButton": "Lösung zeigen",
+     "tryAgainButton": "Nochmal",
+     "tipsLabel": "Tipp anzeigen",
+     "scoreBarLabel": ":num von :total Punkten",
+     "tipAvailable": "Tipp verfügbar",
+     "feedbackAvailable": "Rückmeldung verfügbar",
+     "readFeedback": "Rückmeldung vorlesen",
+     "wrongAnswer": "Falsche Antwort",
+     "correctAnswer": "Richtige Antwort",
+     "shouldCheck": "Hätte gewählt werden müssen",
+     "shouldNotCheck": "Hätte nicht gewählt werden müssen",
+     "noInput": "Bitte erst eine Antwort wählen",
+     "a11yCheck": "Antwort überprüfen",
+     "a11yShowSolution": "Lösung anzeigen",
+     "a11yRetry": "Nochmal versuchen"
+    },
+    "confirmCheck": {
+     "header": "Abgeben?",
+     "body": "Sicher?",
+     "cancelLabel": "Abbrechen",
+     "confirmLabel": "Abgeben"
+    },
+    "confirmRetry": {
+     "header": "Nochmal?",
+     "body": "Sicher?",
+     "cancelLabel": "Abbrechen",
+     "confirmLabel": "Bestätigen"
+    }
+   }
+  },
+  {
+   "library": "H5P.MultiChoice 1.16",
+   "subContentId": "98267e95-94ff-4819-ba6a-18609ce1cc48",
+   "metadata": {
+    "contentType": "Multiple Choice",
+    "license": "U",
+    "title": "Frage 10"
+   },
+   "params": {
+    "question": "<p>Ein Elektron wird mit einer höheren Spannung beschleunigt. Wie ändert sich seine de-Broglie-Wellenlänge?</p>",
+    "answers": [
+     {
+      "text": "<div>Sie wird kleiner.</div>",
+      "correct": true,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Richtig!</strong> Mehr Spannung, mehr Geschwindigkeit, größerer Impuls p. Wegen λ = h/p sinkt die Wellenlänge. Genau das nutzt das Elektronenmikroskop.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Sie wird größer.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Mehr Spannung, mehr Geschwindigkeit, größerer Impuls p. Wegen λ = h/p sinkt die Wellenlänge. Genau das nutzt das Elektronenmikroskop.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Sie bleibt gleich.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Mehr Spannung, mehr Geschwindigkeit, größerer Impuls p. Wegen λ = h/p sinkt die Wellenlänge. Genau das nutzt das Elektronenmikroskop.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Das Elektron verliert seine Wellenlänge.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Mehr Spannung, mehr Geschwindigkeit, größerer Impuls p. Wegen λ = h/p sinkt die Wellenlänge. Genau das nutzt das Elektronenmikroskop.</div>",
+       "notChosenFeedback": ""
+      }
+     }
+    ],
+    "media": {
+     "disableImageZooming": false
+    },
+    "overallFeedback": [
+     {
+      "from": 0,
+      "to": 100
+     }
+    ],
+    "behaviour": {
+     "enableRetry": false,
+     "enableSolutionsButton": true,
+     "enableCheckButton": true,
+     "type": "auto",
+     "singlePoint": false,
+     "randomAnswers": true,
+     "showSolutionsRequiresInput": true,
+     "confirmCheckDialog": false,
+     "confirmRetryDialog": false,
+     "autoCheck": false,
+     "passPercentage": 100,
+     "showScorePoints": true
+    },
+    "UI": {
+     "checkAnswerButton": "Überprüfen",
+     "submitAnswerButton": "Abgeben",
+     "showSolutionButton": "Lösung zeigen",
+     "tryAgainButton": "Nochmal",
+     "tipsLabel": "Tipp anzeigen",
+     "scoreBarLabel": ":num von :total Punkten",
+     "tipAvailable": "Tipp verfügbar",
+     "feedbackAvailable": "Rückmeldung verfügbar",
+     "readFeedback": "Rückmeldung vorlesen",
+     "wrongAnswer": "Falsche Antwort",
+     "correctAnswer": "Richtige Antwort",
+     "shouldCheck": "Hätte gewählt werden müssen",
+     "shouldNotCheck": "Hätte nicht gewählt werden müssen",
+     "noInput": "Bitte erst eine Antwort wählen",
+     "a11yCheck": "Antwort überprüfen",
+     "a11yShowSolution": "Lösung anzeigen",
+     "a11yRetry": "Nochmal versuchen"
+    },
+    "confirmCheck": {
+     "header": "Abgeben?",
+     "body": "Sicher?",
+     "cancelLabel": "Abbrechen",
+     "confirmLabel": "Abgeben"
+    },
+    "confirmRetry": {
+     "header": "Nochmal?",
+     "body": "Sicher?",
+     "cancelLabel": "Abbrechen",
+     "confirmLabel": "Bestätigen"
+    }
+   }
+  },
+  {
+   "library": "H5P.MultiChoice 1.16",
+   "subContentId": "2fbb895d-9be0-4231-8d0e-5b6c2f56f7b4",
+   "metadata": {
+    "contentType": "Multiple Choice",
+    "license": "U",
+    "title": "Frage 11"
+   },
+   "params": {
+    "question": "<p>Elektronen werden <strong>einzeln</strong> durch einen Doppelspalt geschickt. Was sieht man nach den ersten 20 Elektronen auf dem Schirm?</p>",
+    "answers": [
+     {
+      "text": "<div>Einzelne Punkte, scheinbar zufällig verteilt.</div>",
+      "correct": true,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Richtig!</strong> Jedes Elektron landet als einzelner Punkt. Das Streifenmuster entsteht erst aus vielen Tausend Elektronen. Wo ein einzelnes landet, lässt sich nur mit einer Wahrscheinlichkeit angeben.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Schon ein klares Streifenmuster, nur schwächer.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Jedes Elektron landet als einzelner Punkt. Das Streifenmuster entsteht erst aus vielen Tausend Elektronen. Wo ein einzelnes landet, lässt sich nur mit einer Wahrscheinlichkeit angeben.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Zwei helle Streifen hinter den Spalten.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Jedes Elektron landet als einzelner Punkt. Das Streifenmuster entsteht erst aus vielen Tausend Elektronen. Wo ein einzelnes landet, lässt sich nur mit einer Wahrscheinlichkeit angeben.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Nichts, einzelne Elektronen sind nicht nachweisbar.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Jedes Elektron landet als einzelner Punkt. Das Streifenmuster entsteht erst aus vielen Tausend Elektronen. Wo ein einzelnes landet, lässt sich nur mit einer Wahrscheinlichkeit angeben.</div>",
+       "notChosenFeedback": ""
+      }
+     }
+    ],
+    "media": {
+     "disableImageZooming": false
+    },
+    "overallFeedback": [
+     {
+      "from": 0,
+      "to": 100
+     }
+    ],
+    "behaviour": {
+     "enableRetry": false,
+     "enableSolutionsButton": true,
+     "enableCheckButton": true,
+     "type": "auto",
+     "singlePoint": false,
+     "randomAnswers": true,
+     "showSolutionsRequiresInput": true,
+     "confirmCheckDialog": false,
+     "confirmRetryDialog": false,
+     "autoCheck": false,
+     "passPercentage": 100,
+     "showScorePoints": true
+    },
+    "UI": {
+     "checkAnswerButton": "Überprüfen",
+     "submitAnswerButton": "Abgeben",
+     "showSolutionButton": "Lösung zeigen",
+     "tryAgainButton": "Nochmal",
+     "tipsLabel": "Tipp anzeigen",
+     "scoreBarLabel": ":num von :total Punkten",
+     "tipAvailable": "Tipp verfügbar",
+     "feedbackAvailable": "Rückmeldung verfügbar",
+     "readFeedback": "Rückmeldung vorlesen",
+     "wrongAnswer": "Falsche Antwort",
+     "correctAnswer": "Richtige Antwort",
+     "shouldCheck": "Hätte gewählt werden müssen",
+     "shouldNotCheck": "Hätte nicht gewählt werden müssen",
+     "noInput": "Bitte erst eine Antwort wählen",
+     "a11yCheck": "Antwort überprüfen",
+     "a11yShowSolution": "Lösung anzeigen",
+     "a11yRetry": "Nochmal versuchen"
+    },
+    "confirmCheck": {
+     "header": "Abgeben?",
+     "body": "Sicher?",
+     "cancelLabel": "Abbrechen",
+     "confirmLabel": "Abgeben"
+    },
+    "confirmRetry": {
+     "header": "Nochmal?",
+     "body": "Sicher?",
+     "cancelLabel": "Abbrechen",
+     "confirmLabel": "Bestätigen"
+    }
+   }
+  },
+  {
+   "library": "H5P.MultiChoice 1.16",
+   "subContentId": "a110d013-65f5-4d8e-a2a0-b71912147e58",
+   "metadata": {
+    "contentType": "Multiple Choice",
+    "license": "U",
+    "title": "Frage 12"
+   },
+   "params": {
+    "question": "<p>Man baut am Doppelspalt einen Detektor ein, der verrät, durch welchen Spalt jedes Elektron fliegt. Was passiert mit dem Muster?</p>",
+    "answers": [
+     {
+      "text": "<div>Das Interferenzmuster verschwindet.</div>",
+      "correct": true,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Richtig!</strong> Weg-Information und Interferenz schließen sich aus. Sobald man weiß, welcher Spalt, verhält sich das Elektron wie ein Teilchen.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Das Muster wird schärfer.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Weg-Information und Interferenz schließen sich aus. Sobald man weiß, welcher Spalt, verhält sich das Elektron wie ein Teilchen.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Es bleibt unverändert.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Weg-Information und Interferenz schließen sich aus. Sobald man weiß, welcher Spalt, verhält sich das Elektron wie ein Teilchen.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Es entstehen doppelt so viele Streifen.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Weg-Information und Interferenz schließen sich aus. Sobald man weiß, welcher Spalt, verhält sich das Elektron wie ein Teilchen.</div>",
+       "notChosenFeedback": ""
+      }
+     }
+    ],
+    "media": {
+     "disableImageZooming": false
+    },
+    "overallFeedback": [
+     {
+      "from": 0,
+      "to": 100
+     }
+    ],
+    "behaviour": {
+     "enableRetry": false,
+     "enableSolutionsButton": true,
+     "enableCheckButton": true,
+     "type": "auto",
+     "singlePoint": false,
+     "randomAnswers": true,
+     "showSolutionsRequiresInput": true,
+     "confirmCheckDialog": false,
+     "confirmRetryDialog": false,
+     "autoCheck": false,
+     "passPercentage": 100,
+     "showScorePoints": true
+    },
+    "UI": {
+     "checkAnswerButton": "Überprüfen",
+     "submitAnswerButton": "Abgeben",
+     "showSolutionButton": "Lösung zeigen",
+     "tryAgainButton": "Nochmal",
+     "tipsLabel": "Tipp anzeigen",
+     "scoreBarLabel": ":num von :total Punkten",
+     "tipAvailable": "Tipp verfügbar",
+     "feedbackAvailable": "Rückmeldung verfügbar",
+     "readFeedback": "Rückmeldung vorlesen",
+     "wrongAnswer": "Falsche Antwort",
+     "correctAnswer": "Richtige Antwort",
+     "shouldCheck": "Hätte gewählt werden müssen",
+     "shouldNotCheck": "Hätte nicht gewählt werden müssen",
+     "noInput": "Bitte erst eine Antwort wählen",
+     "a11yCheck": "Antwort überprüfen",
+     "a11yShowSolution": "Lösung anzeigen",
+     "a11yRetry": "Nochmal versuchen"
+    },
+    "confirmCheck": {
+     "header": "Abgeben?",
+     "body": "Sicher?",
+     "cancelLabel": "Abbrechen",
+     "confirmLabel": "Abgeben"
+    },
+    "confirmRetry": {
+     "header": "Nochmal?",
+     "body": "Sicher?",
+     "cancelLabel": "Abbrechen",
+     "confirmLabel": "Bestätigen"
+    }
+   }
+  },
+  {
+   "library": "H5P.MultiChoice 1.16",
+   "subContentId": "7316d5fe-84b1-45d6-8820-a85c9a458654",
+   "metadata": {
+    "contentType": "Multiple Choice",
+    "license": "U",
+    "title": "Frage 13"
+   },
+   "params": {
+    "question": "<p>Welcher Begriff der klassischen Physik lässt sich auf Quantenobjekte am Doppelspalt <strong>nicht</strong> anwenden?</p>",
+    "answers": [
+     {
+      "text": "<div>Die Bahn eines Teilchens.</div>",
+      "correct": true,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Richtig!</strong> Ein Elektron hat zwischen Quelle und Schirm keine bestimmte Bahn. Deshalb ist die Frage „durch welchen Spalt?“ ohne Messung nicht beantwortbar.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Die Energie.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Ein Elektron hat zwischen Quelle und Schirm keine bestimmte Bahn. Deshalb ist die Frage „durch welchen Spalt?“ ohne Messung nicht beantwortbar.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Die Ladung.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Ein Elektron hat zwischen Quelle und Schirm keine bestimmte Bahn. Deshalb ist die Frage „durch welchen Spalt?“ ohne Messung nicht beantwortbar.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Die Masse.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Ein Elektron hat zwischen Quelle und Schirm keine bestimmte Bahn. Deshalb ist die Frage „durch welchen Spalt?“ ohne Messung nicht beantwortbar.</div>",
+       "notChosenFeedback": ""
+      }
+     }
+    ],
+    "media": {
+     "disableImageZooming": false
+    },
+    "overallFeedback": [
+     {
+      "from": 0,
+      "to": 100
+     }
+    ],
+    "behaviour": {
+     "enableRetry": false,
+     "enableSolutionsButton": true,
+     "enableCheckButton": true,
+     "type": "auto",
+     "singlePoint": false,
+     "randomAnswers": true,
+     "showSolutionsRequiresInput": true,
+     "confirmCheckDialog": false,
+     "confirmRetryDialog": false,
+     "autoCheck": false,
+     "passPercentage": 100,
+     "showScorePoints": true
+    },
+    "UI": {
+     "checkAnswerButton": "Überprüfen",
+     "submitAnswerButton": "Abgeben",
+     "showSolutionButton": "Lösung zeigen",
+     "tryAgainButton": "Nochmal",
+     "tipsLabel": "Tipp anzeigen",
+     "scoreBarLabel": ":num von :total Punkten",
+     "tipAvailable": "Tipp verfügbar",
+     "feedbackAvailable": "Rückmeldung verfügbar",
+     "readFeedback": "Rückmeldung vorlesen",
+     "wrongAnswer": "Falsche Antwort",
+     "correctAnswer": "Richtige Antwort",
+     "shouldCheck": "Hätte gewählt werden müssen",
+     "shouldNotCheck": "Hätte nicht gewählt werden müssen",
+     "noInput": "Bitte erst eine Antwort wählen",
+     "a11yCheck": "Antwort überprüfen",
+     "a11yShowSolution": "Lösung anzeigen",
+     "a11yRetry": "Nochmal versuchen"
+    },
+    "confirmCheck": {
+     "header": "Abgeben?",
+     "body": "Sicher?",
+     "cancelLabel": "Abbrechen",
+     "confirmLabel": "Abgeben"
+    },
+    "confirmRetry": {
+     "header": "Nochmal?",
+     "body": "Sicher?",
+     "cancelLabel": "Abbrechen",
+     "confirmLabel": "Bestätigen"
+    }
+   }
+  },
+  {
+   "library": "H5P.MultiChoice 1.16",
+   "subContentId": "a5a66ed0-8f61-474f-bbd6-61db2f88c9b5",
+   "metadata": {
+    "contentType": "Multiple Choice",
+    "license": "U",
+    "title": "Frage 14"
+   },
+   "params": {
+    "question": "<p>Zwei verschränkte Photonen fliegen zu zwei Polarisationsfiltern, die gleich gestellt sind. Kann man damit eine Nachricht schneller als das Licht verschicken?</p>",
+    "answers": [
+     {
+      "text": "<div>Nein, das einzelne Messergebnis ist reiner Zufall.</div>",
+      "correct": true,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Richtig!</strong> Beide Messreihen stimmen überein, aber jedes einzelne Ergebnis ist zufällig. Erst der Vergleich zeigt die Übereinstimmung, und der braucht einen gewöhnlichen Übertragungsweg.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Ja, die Messung am einen Photon legt das andere sofort fest.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Beide Messreihen stimmen überein, aber jedes einzelne Ergebnis ist zufällig. Erst der Vergleich zeigt die Übereinstimmung, und der braucht einen gewöhnlichen Übertragungsweg.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Ja, aber nur über kurze Strecken.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Beide Messreihen stimmen überein, aber jedes einzelne Ergebnis ist zufällig. Erst der Vergleich zeigt die Übereinstimmung, und der braucht einen gewöhnlichen Übertragungsweg.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Nein, weil Photonen nie schneller als Licht sind.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Beide Messreihen stimmen überein, aber jedes einzelne Ergebnis ist zufällig. Erst der Vergleich zeigt die Übereinstimmung, und der braucht einen gewöhnlichen Übertragungsweg.</div>",
+       "notChosenFeedback": ""
+      }
+     }
+    ],
+    "media": {
+     "disableImageZooming": false
+    },
+    "overallFeedback": [
+     {
+      "from": 0,
+      "to": 100
+     }
+    ],
+    "behaviour": {
+     "enableRetry": false,
+     "enableSolutionsButton": true,
+     "enableCheckButton": true,
+     "type": "auto",
+     "singlePoint": false,
+     "randomAnswers": true,
+     "showSolutionsRequiresInput": true,
+     "confirmCheckDialog": false,
+     "confirmRetryDialog": false,
+     "autoCheck": false,
+     "passPercentage": 100,
+     "showScorePoints": true
+    },
+    "UI": {
+     "checkAnswerButton": "Überprüfen",
+     "submitAnswerButton": "Abgeben",
+     "showSolutionButton": "Lösung zeigen",
+     "tryAgainButton": "Nochmal",
+     "tipsLabel": "Tipp anzeigen",
+     "scoreBarLabel": ":num von :total Punkten",
+     "tipAvailable": "Tipp verfügbar",
+     "feedbackAvailable": "Rückmeldung verfügbar",
+     "readFeedback": "Rückmeldung vorlesen",
+     "wrongAnswer": "Falsche Antwort",
+     "correctAnswer": "Richtige Antwort",
+     "shouldCheck": "Hätte gewählt werden müssen",
+     "shouldNotCheck": "Hätte nicht gewählt werden müssen",
+     "noInput": "Bitte erst eine Antwort wählen",
+     "a11yCheck": "Antwort überprüfen",
+     "a11yShowSolution": "Lösung anzeigen",
+     "a11yRetry": "Nochmal versuchen"
+    },
+    "confirmCheck": {
+     "header": "Abgeben?",
+     "body": "Sicher?",
+     "cancelLabel": "Abbrechen",
+     "confirmLabel": "Abgeben"
+    },
+    "confirmRetry": {
+     "header": "Nochmal?",
+     "body": "Sicher?",
+     "cancelLabel": "Abbrechen",
+     "confirmLabel": "Bestätigen"
+    }
+   }
+  },
+  {
+   "library": "H5P.MultiChoice 1.16",
+   "subContentId": "e66a7517-976b-4a7c-9144-643d4372199c",
+   "metadata": {
+    "contentType": "Multiple Choice",
+    "license": "U",
+    "title": "Frage 15"
+   },
+   "params": {
+    "question": "<p>Rutherford: Fast alle α-Teilchen fliegen ungehindert durch die dünne Goldfolie. Was folgt daraus?</p>",
+    "answers": [
+     {
+      "text": "<div>Das Atom ist fast vollständig leer.</div>",
+      "correct": true,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Richtig!</strong> Die Masse und die positive Ladung sitzen in einem winzigen Kern. Der Rest des Atoms ist für die schweren α-Teilchen praktisch leer.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Gold ist durchsichtig für α-Teilchen.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Die Masse und die positive Ladung sitzen in einem winzigen Kern. Der Rest des Atoms ist für die schweren α-Teilchen praktisch leer.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Die α-Teilchen sind kleiner als Elektronen.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Die Masse und die positive Ladung sitzen in einem winzigen Kern. Der Rest des Atoms ist für die schweren α-Teilchen praktisch leer.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Die Atome liegen weit auseinander.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Die Masse und die positive Ladung sitzen in einem winzigen Kern. Der Rest des Atoms ist für die schweren α-Teilchen praktisch leer.</div>",
+       "notChosenFeedback": ""
+      }
+     }
+    ],
+    "media": {
+     "disableImageZooming": false
+    },
+    "overallFeedback": [
+     {
+      "from": 0,
+      "to": 100
+     }
+    ],
+    "behaviour": {
+     "enableRetry": false,
+     "enableSolutionsButton": true,
+     "enableCheckButton": true,
+     "type": "auto",
+     "singlePoint": false,
+     "randomAnswers": true,
+     "showSolutionsRequiresInput": true,
+     "confirmCheckDialog": false,
+     "confirmRetryDialog": false,
+     "autoCheck": false,
+     "passPercentage": 100,
+     "showScorePoints": true
+    },
+    "UI": {
+     "checkAnswerButton": "Überprüfen",
+     "submitAnswerButton": "Abgeben",
+     "showSolutionButton": "Lösung zeigen",
+     "tryAgainButton": "Nochmal",
+     "tipsLabel": "Tipp anzeigen",
+     "scoreBarLabel": ":num von :total Punkten",
+     "tipAvailable": "Tipp verfügbar",
+     "feedbackAvailable": "Rückmeldung verfügbar",
+     "readFeedback": "Rückmeldung vorlesen",
+     "wrongAnswer": "Falsche Antwort",
+     "correctAnswer": "Richtige Antwort",
+     "shouldCheck": "Hätte gewählt werden müssen",
+     "shouldNotCheck": "Hätte nicht gewählt werden müssen",
+     "noInput": "Bitte erst eine Antwort wählen",
+     "a11yCheck": "Antwort überprüfen",
+     "a11yShowSolution": "Lösung anzeigen",
+     "a11yRetry": "Nochmal versuchen"
+    },
+    "confirmCheck": {
+     "header": "Abgeben?",
+     "body": "Sicher?",
+     "cancelLabel": "Abbrechen",
+     "confirmLabel": "Abgeben"
+    },
+    "confirmRetry": {
+     "header": "Nochmal?",
+     "body": "Sicher?",
+     "cancelLabel": "Abbrechen",
+     "confirmLabel": "Bestätigen"
+    }
+   }
+  },
+  {
+   "library": "H5P.MultiChoice 1.16",
+   "subContentId": "14d772de-7ed9-48fd-a7e8-d477deb0e323",
+   "metadata": {
+    "contentType": "Multiple Choice",
+    "license": "U",
+    "title": "Frage 16"
+   },
+   "params": {
+    "question": "<p>Ganz wenige α-Teilchen werden fast zurückgeworfen. Was folgt daraus?</p>",
+    "answers": [
+     {
+      "text": "<div>Es gibt einen winzigen, schweren, positiv geladenen Kern.</div>",
+      "correct": true,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Richtig!</strong> Nur eine große, auf engem Raum konzentrierte positive Ladung mit viel Masse kann ein α-Teilchen so stark umlenken. Elektronen sind dafür viel zu leicht.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Die Elektronen stoßen die α-Teilchen zurück.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Nur eine große, auf engem Raum konzentrierte positive Ladung mit viel Masse kann ein α-Teilchen so stark umlenken. Elektronen sind dafür viel zu leicht.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Die Goldfolie hat Löcher.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Nur eine große, auf engem Raum konzentrierte positive Ladung mit viel Masse kann ein α-Teilchen so stark umlenken. Elektronen sind dafür viel zu leicht.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Die α-Teilchen sind negativ geladen.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Nur eine große, auf engem Raum konzentrierte positive Ladung mit viel Masse kann ein α-Teilchen so stark umlenken. Elektronen sind dafür viel zu leicht.</div>",
+       "notChosenFeedback": ""
+      }
+     }
+    ],
+    "media": {
+     "disableImageZooming": false
+    },
+    "overallFeedback": [
+     {
+      "from": 0,
+      "to": 100
+     }
+    ],
+    "behaviour": {
+     "enableRetry": false,
+     "enableSolutionsButton": true,
+     "enableCheckButton": true,
+     "type": "auto",
+     "singlePoint": false,
+     "randomAnswers": true,
+     "showSolutionsRequiresInput": true,
+     "confirmCheckDialog": false,
+     "confirmRetryDialog": false,
+     "autoCheck": false,
+     "passPercentage": 100,
+     "showScorePoints": true
+    },
+    "UI": {
+     "checkAnswerButton": "Überprüfen",
+     "submitAnswerButton": "Abgeben",
+     "showSolutionButton": "Lösung zeigen",
+     "tryAgainButton": "Nochmal",
+     "tipsLabel": "Tipp anzeigen",
+     "scoreBarLabel": ":num von :total Punkten",
+     "tipAvailable": "Tipp verfügbar",
+     "feedbackAvailable": "Rückmeldung verfügbar",
+     "readFeedback": "Rückmeldung vorlesen",
+     "wrongAnswer": "Falsche Antwort",
+     "correctAnswer": "Richtige Antwort",
+     "shouldCheck": "Hätte gewählt werden müssen",
+     "shouldNotCheck": "Hätte nicht gewählt werden müssen",
+     "noInput": "Bitte erst eine Antwort wählen",
+     "a11yCheck": "Antwort überprüfen",
+     "a11yShowSolution": "Lösung anzeigen",
+     "a11yRetry": "Nochmal versuchen"
+    },
+    "confirmCheck": {
+     "header": "Abgeben?",
+     "body": "Sicher?",
+     "cancelLabel": "Abbrechen",
+     "confirmLabel": "Abgeben"
+    },
+    "confirmRetry": {
+     "header": "Nochmal?",
+     "body": "Sicher?",
+     "cancelLabel": "Abbrechen",
+     "confirmLabel": "Bestätigen"
+    }
+   }
+  },
+  {
+   "library": "H5P.MultiChoice 1.16",
+   "subContentId": "3c3477d5-eb76-4068-97cf-366a689c627d",
+   "metadata": {
+    "contentType": "Multiple Choice",
+    "license": "U",
+    "title": "Frage 17"
+   },
+   "params": {
+    "question": "<p>Leuchtendes Wasserstoffgas sendet nur wenige scharfe Spektrallinien aus. Was schließt man daraus über die Atomhülle?</p>",
+    "answers": [
+     {
+      "text": "<div>Die Energie der Elektronen kann nur bestimmte Werte annehmen.</div>",
+      "correct": true,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Richtig!</strong> Jede Linie besteht aus Photonen einer bestimmten Energie. Ein Atom kann also nur bestimmte Energieportionen abgeben. Die Energie in der Hülle ist gestuft.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Die Elektronen kreisen immer schneller.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Jede Linie besteht aus Photonen einer bestimmten Energie. Ein Atom kann also nur bestimmte Energieportionen abgeben. Die Energie in der Hülle ist gestuft.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Wasserstoff leuchtet nur in einer Farbe.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Jede Linie besteht aus Photonen einer bestimmten Energie. Ein Atom kann also nur bestimmte Energieportionen abgeben. Die Energie in der Hülle ist gestuft.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Das Rutherford-Modell ist bestätigt.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Jede Linie besteht aus Photonen einer bestimmten Energie. Ein Atom kann also nur bestimmte Energieportionen abgeben. Die Energie in der Hülle ist gestuft.</div>",
+       "notChosenFeedback": ""
+      }
+     }
+    ],
+    "media": {
+     "disableImageZooming": false
+    },
+    "overallFeedback": [
+     {
+      "from": 0,
+      "to": 100
+     }
+    ],
+    "behaviour": {
+     "enableRetry": false,
+     "enableSolutionsButton": true,
+     "enableCheckButton": true,
+     "type": "auto",
+     "singlePoint": false,
+     "randomAnswers": true,
+     "showSolutionsRequiresInput": true,
+     "confirmCheckDialog": false,
+     "confirmRetryDialog": false,
+     "autoCheck": false,
+     "passPercentage": 100,
+     "showScorePoints": true
+    },
+    "UI": {
+     "checkAnswerButton": "Überprüfen",
+     "submitAnswerButton": "Abgeben",
+     "showSolutionButton": "Lösung zeigen",
+     "tryAgainButton": "Nochmal",
+     "tipsLabel": "Tipp anzeigen",
+     "scoreBarLabel": ":num von :total Punkten",
+     "tipAvailable": "Tipp verfügbar",
+     "feedbackAvailable": "Rückmeldung verfügbar",
+     "readFeedback": "Rückmeldung vorlesen",
+     "wrongAnswer": "Falsche Antwort",
+     "correctAnswer": "Richtige Antwort",
+     "shouldCheck": "Hätte gewählt werden müssen",
+     "shouldNotCheck": "Hätte nicht gewählt werden müssen",
+     "noInput": "Bitte erst eine Antwort wählen",
+     "a11yCheck": "Antwort überprüfen",
+     "a11yShowSolution": "Lösung anzeigen",
+     "a11yRetry": "Nochmal versuchen"
+    },
+    "confirmCheck": {
+     "header": "Abgeben?",
+     "body": "Sicher?",
+     "cancelLabel": "Abbrechen",
+     "confirmLabel": "Abgeben"
+    },
+    "confirmRetry": {
+     "header": "Nochmal?",
+     "body": "Sicher?",
+     "cancelLabel": "Abbrechen",
+     "confirmLabel": "Bestätigen"
+    }
+   }
+  },
+  {
+   "library": "H5P.MultiChoice 1.16",
+   "subContentId": "ad0fe158-3d48-45c8-a930-fa23fb890e1e",
+   "metadata": {
+    "contentType": "Multiple Choice",
+    "license": "U",
+    "title": "Frage 18"
+   },
+   "params": {
+    "question": "<p>Weißes Licht wird durch kühles Wasserstoffgas geschickt. Wo liegen die dunklen Linien im Spektrum?</p>",
+    "answers": [
+     {
+      "text": "<div>Genau dort, wo leuchtender Wasserstoff seine hellen Linien hat.</div>",
+      "correct": true,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Richtig!</strong> Ein Gas verschluckt genau die Photonen, die es auch aussenden kann.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Zwischen den hellen Wasserstofflinien.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Ein Gas verschluckt genau die Photonen, die es auch aussenden kann.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Gleichmäßig über das Spektrum verteilt.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Ein Gas verschluckt genau die Photonen, die es auch aussenden kann.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Nur im roten Bereich.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Ein Gas verschluckt genau die Photonen, die es auch aussenden kann.</div>",
+       "notChosenFeedback": ""
+      }
+     }
+    ],
+    "media": {
+     "disableImageZooming": false
+    },
+    "overallFeedback": [
+     {
+      "from": 0,
+      "to": 100
+     }
+    ],
+    "behaviour": {
+     "enableRetry": false,
+     "enableSolutionsButton": true,
+     "enableCheckButton": true,
+     "type": "auto",
+     "singlePoint": false,
+     "randomAnswers": true,
+     "showSolutionsRequiresInput": true,
+     "confirmCheckDialog": false,
+     "confirmRetryDialog": false,
+     "autoCheck": false,
+     "passPercentage": 100,
+     "showScorePoints": true
+    },
+    "UI": {
+     "checkAnswerButton": "Überprüfen",
+     "submitAnswerButton": "Abgeben",
+     "showSolutionButton": "Lösung zeigen",
+     "tryAgainButton": "Nochmal",
+     "tipsLabel": "Tipp anzeigen",
+     "scoreBarLabel": ":num von :total Punkten",
+     "tipAvailable": "Tipp verfügbar",
+     "feedbackAvailable": "Rückmeldung verfügbar",
+     "readFeedback": "Rückmeldung vorlesen",
+     "wrongAnswer": "Falsche Antwort",
+     "correctAnswer": "Richtige Antwort",
+     "shouldCheck": "Hätte gewählt werden müssen",
+     "shouldNotCheck": "Hätte nicht gewählt werden müssen",
+     "noInput": "Bitte erst eine Antwort wählen",
+     "a11yCheck": "Antwort überprüfen",
+     "a11yShowSolution": "Lösung anzeigen",
+     "a11yRetry": "Nochmal versuchen"
+    },
+    "confirmCheck": {
+     "header": "Abgeben?",
+     "body": "Sicher?",
+     "cancelLabel": "Abbrechen",
+     "confirmLabel": "Abgeben"
+    },
+    "confirmRetry": {
+     "header": "Nochmal?",
+     "body": "Sicher?",
+     "cancelLabel": "Abbrechen",
+     "confirmLabel": "Bestätigen"
+    }
+   }
+  },
+  {
+   "library": "H5P.MultiChoice 1.16",
+   "subContentId": "b233936f-a61e-44e8-a70c-cbf75f05b1b0",
+   "metadata": {
+    "contentType": "Multiple Choice",
+    "license": "U",
+    "title": "Frage 19"
+   },
+   "params": {
+    "question": "<p>Eine Lichterkette hat rote und blaue LEDs. Welche Photonen tragen mehr Energie?</p>",
+    "answers": [
+     {
+      "text": "<div>Die blauen.</div>",
+      "correct": true,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Richtig!</strong> Blaues Licht hat die kürzere Wellenlänge und damit die höhere Frequenz. E = h · c/λ: Blau etwa 2,7 eV, Rot etwa 1,9 eV.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Die roten.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Blaues Licht hat die kürzere Wellenlänge und damit die höhere Frequenz. E = h · c/λ: Blau etwa 2,7 eV, Rot etwa 1,9 eV.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Beide gleich viel.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Blaues Licht hat die kürzere Wellenlänge und damit die höhere Frequenz. E = h · c/λ: Blau etwa 2,7 eV, Rot etwa 1,9 eV.</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>Das hängt von der Helligkeit ab.</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div><strong>Leider nicht.</strong> Blaues Licht hat die kürzere Wellenlänge und damit die höhere Frequenz. E = h · c/λ: Blau etwa 2,7 eV, Rot etwa 1,9 eV.</div>",
+       "notChosenFeedback": ""
+      }
+     }
+    ],
+    "media": {
+     "disableImageZooming": false
+    },
+    "overallFeedback": [
+     {
+      "from": 0,
+      "to": 100
+     }
+    ],
+    "behaviour": {
+     "enableRetry": false,
+     "enableSolutionsButton": true,
+     "enableCheckButton": true,
+     "type": "auto",
+     "singlePoint": false,
+     "randomAnswers": true,
+     "showSolutionsRequiresInput": true,
+     "confirmCheckDialog": false,
+     "confirmRetryDialog": false,
+     "autoCheck": false,
+     "passPercentage": 100,
+     "showScorePoints": true
+    },
+    "UI": {
+     "checkAnswerButton": "Überprüfen",
+     "submitAnswerButton": "Abgeben",
+     "showSolutionButton": "Lösung zeigen",
+     "tryAgainButton": "Nochmal",
+     "tipsLabel": "Tipp anzeigen",
+     "scoreBarLabel": ":num von :total Punkten",
+     "tipAvailable": "Tipp verfügbar",
+     "feedbackAvailable": "Rückmeldung verfügbar",
+     "readFeedback": "Rückmeldung vorlesen",
+     "wrongAnswer": "Falsche Antwort",
+     "correctAnswer": "Richtige Antwort",
+     "shouldCheck": "Hätte gewählt werden müssen",
+     "shouldNotCheck": "Hätte nicht gewählt werden müssen",
+     "noInput": "Bitte erst eine Antwort wählen",
+     "a11yCheck": "Antwort überprüfen",
+     "a11yShowSolution": "Lösung anzeigen",
+     "a11yRetry": "Nochmal versuchen"
+    },
+    "confirmCheck": {
+     "header": "Abgeben?",
+     "body": "Sicher?",
+     "cancelLabel": "Abbrechen",
+     "confirmLabel": "Abgeben"
+    },
+    "confirmRetry": {
+     "header": "Nochmal?",
+     "body": "Sicher?",
+     "cancelLabel": "Abbrechen",
+     "confirmLabel": "Bestätigen"
+    }
+   }
+  }
+ ],
+ "texts": {
+  "prevButton": "Vorherige Frage",
+  "previous": "Zurück",
+  "nextButton": "Nächste Frage",
+  "next": "Weiter",
+  "finishButton": "Fertig",
+  "submitButton": "Abgeben",
+  "textualProgress": "Frage @current von @total",
+  "jumpToQuestion": "Frage %d von %total",
+  "questionLabel": "Frage",
+  "readSpeakerProgress": "Frage @current von @total",
+  "unansweredText": "Unbeantwortet",
+  "answeredText": "Beantwortet",
+  "currentQuestionText": "Aktuelle Frage",
+  "navigationLabel": "Fragen",
+  "questionSetInstruction": "Liste der Fragen"
+ },
+ "disableBackwardsNavigation": false,
+ "randomQuestions": false,
+ "endGame": {
+  "showResultPage": false,
+  "showSolutionButton": true,
+  "showRetryButton": true,
+  "noResultMessage": "Geschafft – schöne Ferien!",
+  "message": "Ergebnis:",
+  "scoreBarLabel": "@finals von @totals Punkten",
+  "amountCorrect": "@finals von @totals richtig",
+  "scoreHeader": "Punkte",
+  "overallFeedback": [
+   {
+    "from": 0,
+    "to": 100,
+    "feedback": "Geschafft – schöne Ferien!"
+   }
+  ],
+  "solutionButtonText": "Lösungen zeigen",
+  "retryButtonText": "Nochmal",
+  "finishButtonText": "Fertig",
+  "submitButtonText": "Abgeben",
+  "showAnimations": false,
+  "skippable": false,
+  "skipButtonText": "Überspringen"
+ },
+ "override": {
+  "checkButton": true
+ }
+}

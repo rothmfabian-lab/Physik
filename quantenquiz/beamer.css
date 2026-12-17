@@ -1,0 +1,30 @@
+/* Größere Schrift für den Beamer, nur auf breiten Bildschirmen */
+@media (min-width: 900px) {
+.h5p-content { font-size: 21px !important; }
+.h5p-question-content, .h5p-question-introduction, .h5p-answer, .h5p-answer *,
+.h5p-question-feedback-content-text, .h5p-feedback-dialog, .h5p-feedback-dialog * ,
+.questionset-results, .qs-progress, .intro-page { font-size: 1em !important; line-height: 1.4; }
+.h5p-question-introduction { font-size: 1.15em !important; }
+.h5p-joubelui-button, .h5p-question-buttons button { font-size: 0.95em !important; }
+
+}
+
+/* Navigationsknöpfe der Fragenfolge (neuere H5P-Klassen, im Player nicht gestaltet) */
+.qs-footer { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:12px 16px; }
+.qs-footer .qs-progress { flex:1; text-align:center; }
+.h5p-theme-nav-button, .h5p-theme-primary-cta {
+  font: inherit; font-size: 0.95em !important; cursor: pointer;
+  padding: 0.5em 1.3em; border-radius: 6px; border: 2px solid #1F4E79;
+  background: #fff; color: #1F4E79;
+}
+.h5p-theme-primary-cta { background: #1F4E79; color: #fff; }
+.h5p-theme-nav-button:hover { background: #e8eef6; }
+.h5p-theme-primary-cta:hover { background: #163a5b; }
+.h5p-theme-nav-button.h5p-hidden, .h5p-theme-primary-cta.h5p-hidden { display: none; }
+
+/* Abschlussseite: nur Banner, keine Einzelliste (für das Teamquiz nicht nötig) */
+.h5p-theme-results-list-container { display: none !important; }
+.h5p-theme-results-banner { padding: 2em 1em; text-align: center; background: #e8eef6; border-radius: 8px; }
+.h5p-theme-results-title { font-size: 1.6em; font-weight: 700; color: #1F4E79; margin-bottom: .4em; }
+.h5p-theme-results-score { font-size: 1.1em; }
+.h5p-theme-secondary-cta.h5p-joubelui-button, .questionset-results .h5p-joubelui-button { margin: .6em .3em; }
